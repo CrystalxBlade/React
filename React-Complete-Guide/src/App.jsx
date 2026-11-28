@@ -1,9 +1,10 @@
 
+import Info from './player'
 
 function App() {
 
   return (
-    <h1> Using react with vite | Blade </h1>   
+    <Info/>   
   )
 }
 
