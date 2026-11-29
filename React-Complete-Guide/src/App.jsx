@@ -1,10 +1,10 @@
 
-import Info from './player'
+
+import React from 'react'
 
 function App() {
-
   return (
-    <Info/>   
+    <div>App</div>
   )
 }
 
