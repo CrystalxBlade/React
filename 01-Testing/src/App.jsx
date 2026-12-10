@@ -3,7 +3,7 @@
 function Player()
 {
   return (
-    <h1>This is an App</h1>
+    <h1>This is a Hero</h1>
   )
 }
 

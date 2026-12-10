@@ -1,6 +1,7 @@
 import { createRoot } from 'react-dom/client'
-import App from './App.jsx'
+import Enemy from './Custom.jsx'
+import Player from "./App"
 
 createRoot(document.getElementById('root')).render(
-    <App />
+    <Player/>
 )
