@@ -5,13 +5,24 @@ import viteLogo from './assets/vite.svg'
 import './App.css'
 
 function App() {
-  
-  let counter = 15
+
+  let [counter, setCounter] = useState(0)
 
   const addValue = () => 
   {
     counter += 1
     console.log('Clicked', counter)
+    setCounter(counter)
+  }
+
+  const subValue = () =>
+  {
+    if(counter >= 1)
+    {
+      console.log('Clicked', counter)
+      setCounter(counter - 1)
+    }
+    
   }
 
   return (
@@ -23,7 +34,7 @@ function App() {
 
     <button onClick = {addValue}>Add Value</button>
     <br />
-    <button>Remove Value</button>
+    <button onClick = {subValue}>Remove Value</button>
     </div>
     </>
   )
