@@ -28,7 +28,7 @@ function App() {
   return (
     <>
     <div className="main">
-    <h1>Yo Wassup Gang</h1>
+    <h1>Project 1</h1>
     <h2>Counter Value: {counter}</h2>
 
 
