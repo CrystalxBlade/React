@@ -1,15 +1,16 @@
 import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
 import './App.css'
+import Card1 from './Components/Card'
 
 function App() {
   const [count, setCount] = useState(0)
 
   return (
     <>
-      <h1 className='bg-green-400 p-4 round-xl'>Tailwing Test</h1>
+      <h1 className='bg-green-400 text-black p-4 rounded-xl'>Tailwing Test</h1>
+
+      <Card1/>
+
     </>
   )
 }
